@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Conheça os recursos do DigiSat ERP e do Portal do Contador para gestão fiscal, contábil e integração com Domínio." />
+  <title>FTHEC - Gestão Fiscal e Contábil</title>
+  <link rel="icon" href="/static/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f6f2;--ink:#17212b;--brand:#0f766e;--accent:#d97706}
+    *{box-sizing:border-box} body{margin:0;font-family:'Outfit',sans-serif;background:var(--bg);color:var(--ink)}
+    .top{background:linear-gradient(120deg,#17212b,#0f766e);color:#fff;padding:18px 20px}
+    .nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+    .brand img{height:40px;width:auto}
+    .hero{max-width:1100px;margin:30px auto;padding:32px;background:#fff;border-radius:20px;box-shadow:0 12px 35px rgba(0,0,0,.08)}
+    h1{font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.05;margin:0 0 14px}
+    p{font-size:1.05rem;line-height:1.6;margin:0 0 14px}
+    .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-alt{background:#fff;border:2px solid var(--brand);color:var(--brand)}
+    .cards{max-width:1100px;margin:0 auto 35px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .card{background:#fff;padding:18px;border-radius:16px;border:1px solid #e7e7e7}
+    .card h3{margin:0 0 8px;font-size:1.05rem}
+    .ft{max-width:1100px;margin:0 auto 28px;padding:0 2px;color:#4b5563}
+    .product{max-width:1100px;margin:0 auto 42px;padding:0 20px}
+    .section-heading{margin:0 0 18px;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2}
+    .section-intro{max-width:850px;color:#475569}
+    .highlight{margin:24px 0;padding:20px 22px;background:#f1f5f9;border-left:5px solid var(--brand);border-radius:0 14px 14px 0}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0 32px;padding:0;list-style:none;counter-reset:steps}
+    .steps li{counter-increment:steps;background:#fff;border:1px solid #dbe3eb;border-radius:14px;padding:18px}
+    .steps li:before{content:counter(steps,decimal-leading-zero);display:block;margin-bottom:10px;color:var(--brand);font-weight:800;font-size:1.25rem}
+    .details-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0 30px}
+    .detail-card{background:#fff;border:1px solid #dbe3eb;border-radius:14px;padding:20px}
+    .detail-card h3{margin:0 0 8px;font-size:1.1rem}
+    .detail-card p{font-size:1rem}
+    .product-shot{max-width:900px;margin:18px 0 30px;background:#fff;border:1px solid #dbe3eb;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(23,33,43,.12)}
+    .product-shot img{display:block;width:100%;height:auto}
+    .product-shot figcaption{padding:14px 18px;color:#334155;font-size:.98rem}
+    .table-wrap{overflow-x:auto;background:#fff;border:1px solid #dbe3eb;border-radius:12px}
+    .modules-table{width:100%;min-width:650px;border-collapse:collapse;text-align:left}
+    .modules-table th,.modules-table td{padding:14px;border:1px solid #dbe3eb;vertical-align:top}
+    .modules-table th{background:#17212b;color:#fff}
+    @media(max-width:600px){.hero{margin:18px 14px;padding:24px}.product{padding:0 14px}.steps li,.detail-card{padding:16px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="nav">
+      <div class="brand">
+        <img src="/static/images/logo.png" alt="FTHEC" />
+<span>Fthec sistemas e automação comercial</span>
+      </div>
+      <span>Site estatico online</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Sua empresa não precisa caber no sistema dos outros.</h1>
+      <p>Conheça as soluções da FTHEC para integrar a operação da empresa à rotina fiscal e contábil.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://wa.me/5511982170425/5511976406169" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-alt" href="mailto:fernando.fernandes@fthec.com.br">Enviar e-mail</a>
+      </div>
+    </section>
+
+    <section class="product" aria-labelledby="fiscal-title">
+      <h2 class="section-heading" id="fiscal-title">Gestão fiscal e contábil integrada</h2>
+      <p class="section-intro">O DigiSat ERP organiza as informações da operação e facilita o acompanhamento e o envio de documentos fiscais ao escritório contábil.</p>
+
+      <div class="highlight">
+        <p><strong>Destaque operacional:</strong> Toda movimentação fiscal e financeira registrada no DigiSat ERP alimenta a base de consulta contábil de forma estruturada, reduzindo o tempo de conferência e prevenindo gargalos no fechamento mensal.</p>
+      </div>
+
+      <h2 class="section-heading">Como funciona a rotina do Portal do Contador</h2>
+      <ol class="steps">
+        <li><strong>Operação e sincronização</strong><br />Durante todo o mês, as vendas faturadas e as notas de entrada manifestadas alimentam o repositório fiscal automaticamente.</li>
+        <li><strong>Conferência prévia</strong><br />O escritório contábil acompanha pendências e eventuais divergências tributárias ou de sequência numérica antes do encerramento da competência.</li>
+        <li><strong>Extração e apuração</strong><br />No início do mês subsequente, o contador realiza o download em lote dos arquivos XML e extrai os arquivos fiscais e relatórios diretamente na plataforma.</li>
+        <li><strong>Protocolo e arquivamento</strong><br />O portal registra o histórico de acessos e gerações por usuário e data, assegurando rastreabilidade e organização documental.</li>
+      </ol>
+
+      <h2 class="section-heading">Veja o módulo Fiscal/Contábil em operação</h2>
+      <figure class="product-shot">
+        <img src="static/images/digisat-fiscal-contabil.jpg" alt="Tela do módulo Fiscal/Contábil do DigiSat ERP, com atalhos para o Portal do Contador, exportação e geração de arquivos fiscais." loading="lazy" />
+        <figcaption>O módulo reúne atalhos para a gestão do Portal do Contador, envio e exportação de arquivos, geração de SPED Fiscal, EFD Contribuições, Sintegra e inventário, além de sincronizações com Domínio.</figcaption>
+      </figure>
+
+      <h2 class="section-heading">Visão geral do sistema e recursos</h2>
+      <div class="details-grid">
+        <article class="detail-card">
+          <h3>Visão geral do sistema (DigiSat ERP)</h3>
+          <p>Acesso centralizado a Cadastros, Entradas, Saídas, Ponto de Venda (PDV), Contas a Pagar/Receber e ao módulo Fiscal/Contábil.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Módulo Fiscal/Contábil</h3>
+          <p>Atalhos diretos para Gestão do Portal do Contador, envio e exportação de arquivos, SPED Fiscal, EFD Contribuições, Sintegra, Inventário e sincronizações com Domínio.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Gestão do Portal do Contador</h3>
+          <p>Acompanhamento por período de apuração com abas dedicadas à sincronização, arquivos fiscais (Sintegra/SPED/EFD) e envio de relatórios.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Configurações tributárias e credenciais</h3>
+          <p>Saneamento automático de produtos (NCMs), ativação do envio fiscal ao Portal do Contador, geração de credenciais e integração com Domínio Sistemas.</p>
+        </article>
+      </div>
+
+      <h2 class="section-heading">Principais módulos e recursos</h2>
+      <p class="section-intro">As informações são organizadas por período de apuração e empresa/filial para atender às rotinas dos departamentos fiscal, contábil e de controladoria.</p>
+      <div class="table-wrap">
+        <table class="modules-table">
+          <thead>
+            <tr><th scope="col">Módulo</th><th scope="col">Funcionalidades disponíveis</th><th scope="col">Formatos e saídas</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Documentos Fiscais Eletrônicos (DF-e)</th>
+              <td>Consulta, filtro por status (autorizadas, canceladas, inutilizadas) e download em lote de NF-e, NFC-e, CT-e e NFS-e emitidas e recebidas.</td>
+              <td>Arquivos XML individuais ou compactados (.ZIP) e DANFE em PDF.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card"><h3>ERP Para automação comercial</h3><p>Fluxos adaptados ao seu processo real.</p></article>
+      <article class="card"><h3>Visao Executiva</h3><p>Indicadores para decisao com clareza.</p></article>
+      <article class="card"><h3>Evolucao Continua</h3><p>Ajustes conforme sua operacao cresce.</p></article>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <small>&copy; 2026 FTHEC Sistemas e Automações &reg;</small>
+  </footer>
+</body>
+</html>

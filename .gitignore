@@ -56,7 +56,16 @@ Thumbs.db
 leads.csv
 *.csv
 erp_fthec_site.txt
-public_html_upload/
+public_html_upload/*
+!public_html_upload/.htaccess
+!public_html_upload/index.html
+!public_html_upload/static/
+public_html_upload/static/*
+!public_html_upload/static/images/
+public_html_upload/static/images/*
+!public_html_upload/static/images/digisat-fiscal-contabil.jpg
+!public_html_upload/static/images/favicon.png
+!public_html_upload/static/images/logo.png
 requirements_windows.txt
 setup.sh
 
