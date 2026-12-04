@@ -91,6 +91,52 @@ class CrmAccessRecoveryTests(TestCase):
         self.assertTrue(user.is_superuser)
         self.assertIn("Senha temporaria:", output.getvalue())
 
+    def test_startup_provisioning_preserves_existing_password(self):
+        user = User.objects.create_user(
+            username="crmadmin",
+            email="admin@fthec.com.br",
+            password="SenhaAntigaSegura123!",
+        )
+        output = StringIO()
+
+        call_command(
+            "reset_crm_password",
+            "crmadmin",
+            create=True,
+            preserve_existing_password=True,
+            staff=True,
+            superuser=True,
+            email="admin@fthec.com.br",
+            password="SenhaNovaSegura456!",
+            no_crm_request=True,
+            stdout=output,
+        )
+
+        user.refresh_from_db()
+        self.assertTrue(user.check_password("SenhaAntigaSegura123!"))
+        self.assertFalse(user.check_password("SenhaNovaSegura456!"))
+        self.assertIn("Senha existente preservada.", output.getvalue())
+
+    def test_startup_provisioning_sets_password_for_new_superuser(self):
+        output = StringIO()
+
+        call_command(
+            "reset_crm_password",
+            "crmadmin",
+            create=True,
+            preserve_existing_password=True,
+            staff=True,
+            superuser=True,
+            email="admin@fthec.com.br",
+            password="SenhaNovaSegura456!",
+            no_crm_request=True,
+            stdout=output,
+        )
+
+        user = User.objects.get(username="crmadmin")
+        self.assertTrue(user.check_password("SenhaNovaSegura456!"))
+        self.assertTrue(user.is_superuser)
+
 
 @override_settings(LEADS_CSV_ENABLED=False)
 class InscricaoDiagnosticoTests(TestCase):

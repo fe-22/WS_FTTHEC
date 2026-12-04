@@ -42,6 +42,11 @@ class Command(BaseCommand):
             action="store_true",
             help="Cria o usuario se ele ainda nao existir.",
         )
+        parser.add_argument(
+            "--preserve-existing-password",
+            action="store_true",
+            help="Preserva a senha atual se o usuario ja existir.",
+        )
         parser.add_argument("--email", default="", help="E-mail do usuario.")
         parser.add_argument("--name", default="", help="Nome do usuario.")
         parser.add_argument("--empresa", default="", help="Empresa vinculada ao CRM.")
@@ -78,6 +83,7 @@ class Command(BaseCommand):
             .order_by("id")
             .first()
         )
+        user_exists = user is not None
         created = False
         if user is None:
             if not options["create"]:
@@ -104,13 +110,14 @@ class Command(BaseCommand):
             user.is_staff = True
 
         user.is_active = True
-        password = options["password"].strip() or generate_temporary_password(user)
-        try:
-            validate_password(password, user)
-        except ValidationError as exc:
-            raise CommandError("Senha invalida: " + " ".join(exc.messages)) from exc
-
-        user.set_password(password)
+        preserve_password = user_exists and options["preserve_existing_password"]
+        if not preserve_password:
+            password = options["password"].strip() or generate_temporary_password(user)
+            try:
+                validate_password(password, user)
+            except ValidationError as exc:
+                raise CommandError("Senha invalida: " + " ".join(exc.messages)) from exc
+            user.set_password(password)
         user.save()
 
         if not options["no_crm_request"]:
@@ -134,7 +141,9 @@ class Command(BaseCommand):
         self.stdout.write(f"Acao: {'criado' if created else 'atualizado'}")
         self.stdout.write(f"Usuario: {user.username}")
         self.stdout.write(f"E-mail: {user.email or '-'}")
-        if options["hide_password"]:
+        if preserve_password:
+            self.stdout.write("Senha existente preservada.")
+        elif options["hide_password"]:
             self.stdout.write("Senha temporaria: [oculta]")
         else:
             self.stdout.write(f"Senha temporaria: {password}")

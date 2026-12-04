@@ -15,6 +15,7 @@ if [ -n "${DJANGO_SUPERUSER_USERNAME:-}" ] && [ -n "${DJANGO_SUPERUSER_PASSWORD:
   echo "=== Ensuring Django superuser ==="
   python manage.py reset_crm_password "$DJANGO_SUPERUSER_USERNAME" \
     --create \
+    --preserve-existing-password \
     --staff \
     --superuser \
     --email "${DJANGO_SUPERUSER_EMAIL:-admin@example.com}" \
