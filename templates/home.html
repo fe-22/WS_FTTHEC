@@ -528,6 +528,32 @@
         padding: 42px;
     }
 
+    .fiscal-section {
+        padding: 64px 0;
+        background: rgba(15, 118, 110, 0.045);
+        scroll-margin-top: 90px;
+    }
+
+    .fiscal-highlight {
+        border-left: 5px solid var(--brand);
+        background: #fff;
+    }
+
+    .fiscal-screenshot {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid rgba(24, 36, 50, 0.12);
+        border-radius: 18px;
+        box-shadow: var(--shadow);
+    }
+
+    .fiscal-step-number {
+        color: var(--brand);
+        font-size: 1.2rem;
+        font-weight: 800;
+    }
+
     @media (max-width: 991.98px) {
         .hero-copy {
             padding: 42px 28px 24px;
@@ -702,7 +728,103 @@
                 <p>Teste grátis com orientação de um especialista para configurar seu cenário.</p>
                 <a href="#diagnostico-form">Saiba mais <i class="fas fa-arrow-right ms-1"></i></a>
             </article>
+            <article class="solution-card">
+                <div class="solution-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                <h3>Fiscal e Contábil</h3>
+                <p>Documentos fiscais, arquivos contábeis e integração com o escritório contábil.</p>
+                <a href="#fiscal-contabil">Conheça o módulo <i class="fas fa-arrow-right ms-1"></i></a>
+            </article>
         </div>
+    </div>
+</section>
+
+<section id="fiscal-contabil" class="fiscal-section">
+    <div class="container">
+        <div class="row align-items-center g-4 g-lg-5 mb-4">
+            <div class="col-lg-7">
+                <div class="section-kicker mb-2">DigiSat ERP · Fiscal/Contábil</div>
+                <h2 class="display-6 fw-bold mb-3">Gestão fiscal e contábil integrada</h2>
+                <p class="text-muted mb-0">O DigiSat ERP organiza as informações da operação e facilita o acompanhamento e o envio de documentos fiscais ao escritório contábil.</p>
+            </div>
+            <div class="col-lg-5">
+                <div class="card fiscal-highlight p-4">
+                    <strong class="d-block mb-2">Destaque operacional</strong>
+                    <p class="text-muted mb-0">A movimentação fiscal e financeira alimenta uma base estruturada para consulta contábil, reduzindo o tempo de conferência e ajudando a evitar gargalos no fechamento mensal.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center g-4 mb-5">
+            <div class="col-lg-7">
+                <img class="fiscal-screenshot" src="{% static 'images/digisat-fiscal-contabil.jpg' %}" alt="Tela do módulo Fiscal/Contábil do DigiSat ERP, com atalhos para o Portal do Contador, exportação e geração de arquivos fiscais" loading="lazy">
+            </div>
+            <div class="col-lg-5">
+                <h3 class="h4 fw-bold mb-3">Recursos fiscais em um só lugar</h3>
+                <p class="text-muted">A tela reúne atalhos para a Gestão do Portal do Contador, envio e exportação de arquivos, geração de SPED Fiscal, EFD Contribuições, Sintegra e inventário, além de sincronizações com Domínio.</p>
+                <p class="text-muted mb-0">As informações podem ser organizadas por período de apuração e empresa ou filial, apoiando as rotinas fiscais, contábeis e de controladoria.</p>
+            </div>
+        </div>
+
+        <h3 class="h4 fw-bold mb-3">Como funciona a rotina do Portal do Contador</h3>
+        <div class="row g-3 mb-5">
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <span class="fiscal-step-number mb-2">01</span>
+                    <h4 class="h6 fw-bold">Operação e sincronização</h4>
+                    <p class="text-muted mb-0">Vendas faturadas e notas de entrada manifestadas alimentam o repositório fiscal durante o mês.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <span class="fiscal-step-number mb-2">02</span>
+                    <h4 class="h6 fw-bold">Conferência prévia</h4>
+                    <p class="text-muted mb-0">O escritório contábil acompanha pendências e divergências tributárias ou de sequência numérica antes do fechamento.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <span class="fiscal-step-number mb-2">03</span>
+                    <h4 class="h6 fw-bold">Extração e apuração</h4>
+                    <p class="text-muted mb-0">No início do mês seguinte, o contador baixa arquivos XML em lote e extrai arquivos fiscais e relatórios.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <span class="fiscal-step-number mb-2">04</span>
+                    <h4 class="h6 fw-bold">Protocolo e arquivamento</h4>
+                    <p class="text-muted mb-0">O histórico registra acessos e gerações por usuário e data para facilitar a rastreabilidade documental.</p>
+                </article>
+            </div>
+        </div>
+
+        <h3 class="h4 fw-bold mb-3">Módulos e arquivos disponíveis</h3>
+        <div class="row g-3">
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <h4 class="h6 fw-bold">Documentos fiscais eletrônicos</h4>
+                    <p class="text-muted mb-0">Consulta por status e download em lote de NF-e, NFC-e, CT-e e NFS-e emitidas e recebidas, em XML e DANFE PDF.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <h4 class="h6 fw-bold">Escrituração fiscal</h4>
+                    <p class="text-muted mb-0">Geração e exportação de arquivos SPED Fiscal, EFD Contribuições e Sintegra para as rotinas contábeis.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <h4 class="h6 fw-bold">Integração contábil</h4>
+                    <p class="text-muted mb-0">Envio e exportação de arquivos para contabilidade e sincronizações com Domínio Sistemas.</p>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="card p-4 h-100">
+                    <h4 class="h6 fw-bold">Configurações tributárias</h4>
+                    <p class="text-muted mb-0">Saneamento de NCMs, configuração do envio ao Portal do Contador e gestão de credenciais.</p>
+                </article>
+            </div>
+        </div>
+        <p class="text-muted small mt-3 mb-0">Os recursos e formatos disponíveis podem variar conforme a configuração da empresa e os módulos contratados.</p>
     </div>
 </section>
 
